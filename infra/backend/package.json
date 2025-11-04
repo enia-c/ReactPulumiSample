@@ -1,0 +1,9 @@
+{
+	"name": "@sample/infra-backend",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Backend Infrastructure (Lambda + API Gateway)",
+	"dependencies": {
+		"@sample/backend": "workspace:*"
+	}
+}

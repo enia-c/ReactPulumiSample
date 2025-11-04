@@ -1,0 +1,9 @@
+name: sample-infra-backend
+description: Sample Backend Infrastructure
+main: src/index.ts
+stackConfigDir: config/
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+    tsconfig: ../tsconfig.json # mainからの相対パス

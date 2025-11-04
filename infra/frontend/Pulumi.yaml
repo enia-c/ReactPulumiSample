@@ -1,0 +1,9 @@
+name: sample-infra-frontend
+description: Sample Frontend Infrastructure
+main: src/index.ts
+stackConfigDir: config/
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+    tsconfig: ../tsconfig.json

@@ -1,0 +1,14 @@
+{
+	"extends": "../../tsconfig.base.json",
+	"compilerOptions": {
+		"outDir": "bin",
+		"sourceMap": true,
+		"experimentalDecorators": true,
+		"noFallthroughCasesInSwitch": true,
+		"noImplicitReturns": true,
+		// ↓pulumiでextendsが反映されないため、明示する必要あり。
+		"module": "nodenext",
+		"moduleResolution": "nodenext"
+	},
+	"files": ["src/index.ts"]
+}

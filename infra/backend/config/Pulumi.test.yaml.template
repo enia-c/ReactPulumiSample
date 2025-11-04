@@ -1,0 +1,9 @@
+# test スタック用設定テンプレート
+# S3バックエンド設定後に使用します
+# 使用方法：
+#   1. Pulumi.test.yaml にリネーム
+#   2. encryptionsalt を設定（pulumi stack init 時に自動生成）
+config:
+  aws:region: ap-northeast-1
+  aws:profile: dev  # 開発AWSアカウントのプロファイル
+  # sample-infra-backend:mode は不要（testスタックはmodeで制御）

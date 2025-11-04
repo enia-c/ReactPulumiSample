@@ -1,0 +1,30 @@
+# Logs
+logs
+*.log
+
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+bin
+
+# Environment files (個人の秘密情報、またはデプロイスクリプトが自動生成するもの)
+.env
+.env.local
+.env.dev
+*.local
+
+# Pulumi (個人のスタック設定とローカルバックエンド)
+.pulumi/
+.pulumi-local/
+**/Pulumi.*.yaml
+!**/Pulumi.*.yaml.template
+
+# Tools
+.devbox
+
+# macOS
+.DS_Store
+
+

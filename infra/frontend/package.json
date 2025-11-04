@@ -1,0 +1,9 @@
+{
+	"name": "@sample/infra-frontend",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Frontend Infrastructure (S3 + CloudFront)",
+	"dependencies": {
+		"@sample/frontend": "workspace:*"
+	}
+}

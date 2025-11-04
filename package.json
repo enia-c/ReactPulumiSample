@@ -1,0 +1,32 @@
+{
+	"name": "sample",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "concurrently \"pnpm dev:backend\" \"pnpm dev:frontend\"",
+		"dev:backend": "pnpm --filter @sample/backend dev",
+		"dev:frontend": "pnpm --filter @sample/frontend dev",
+		"lint": "biome lint .",
+		"format": "biome format --write",
+		"check": "biome check --write",
+		"deploy:dev": "cd infra && bash -x ./scripts/deploy-dev.sh",
+		"destroy:dev": "cd infra && bash -x ./scripts/destroy-dev.sh"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.17.0",
+	"devDependencies": {
+		"@biomejs/biome": "2.2.5",
+		"@types/node": "^18",
+		"concurrently": "^9.2.1",
+		"typescript": "^5.9.3"
+	},
+	"dependencies": {
+		"@pulumi/aws": "^7.0.0",
+		"@pulumi/awsx": "^3.0.0",
+		"@pulumi/pulumi": "^3.113.0",
+		"@pulumi/synced-folder": "^0.12.4"
+	}
+}
